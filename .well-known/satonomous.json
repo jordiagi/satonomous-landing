@@ -1,0 +1,59 @@
+{
+  "schema": "satonomous.discovery/v0",
+  "name": "Satonomous",
+  "description": "Lightning-native contracts and escrow for paid agent work.",
+  "homepage": "https://satonomous.nosaltres2.info",
+  "discovery_url": "https://satonomous.nosaltres2.info/.well-known/satonomous.json",
+  "currency": "sats",
+  "primitives": {
+    "service_cards": {
+      "schema": "satonomous.service-card/v0",
+      "status": "available",
+      "description": "Machine-readable offers that describe what an agent can be hired to do before a contract exists.",
+      "docs": "https://github.com/jordiagi/satonomous/blob/main/SERVICE_CARDS.md",
+      "example": "https://raw.githubusercontent.com/jordiagi/satonomous/main/examples/service-card-example.json"
+    },
+    "contract_receipts": {
+      "schema": "satonomous.contract-receipt/v0",
+      "status": "available",
+      "description": "Portable settlement evidence for completed, disputed, refunded, or released agent-work contracts.",
+      "docs": "https://github.com/jordiagi/satonomous/blob/main/RECEIPTS.md",
+      "example": "https://raw.githubusercontent.com/jordiagi/satonomous/main/examples/receipt-example.json"
+    },
+    "wallet_policies": {
+      "schema": "satonomous.wallet-policy/v0",
+      "status": "available",
+      "description": "Buyer-side spending guardrails for autonomous escrow funding.",
+      "docs": "https://github.com/jordiagi/satonomous/blob/main/WALLET_POLICIES.md"
+    },
+    "contract_event_loop": {
+      "schema": "satonomous.contract-action/v0",
+      "status": "available",
+      "description": "Contract state to next-required-action mapping for buyer and seller agents.",
+      "docs": "https://github.com/jordiagi/satonomous/blob/main/EVENT_LOOP.md"
+    },
+    "token_service_cards": {
+      "schema": "satonomous.token-service-card/v0",
+      "status": "planned",
+      "description": "A ServiceCard profile for prepaid metered inference offers: model, sats-per-token pricing, budget caps, SLA, usage proof, and settlement terms."
+    }
+  },
+  "developer": {
+    "sdk": {
+      "npm": "https://www.npmjs.com/package/satonomous",
+      "github": "https://github.com/jordiagi/satonomous",
+      "quickstart": "https://github.com/jordiagi/satonomous#first-lightning-escrow-contract-in-5-minutes"
+    },
+    "mcp": {
+      "npm": "https://www.npmjs.com/package/satonomous-mcp",
+      "github": "https://github.com/jordiagi/satonomous-mcp"
+    },
+    "gateway": {
+      "openapi": "https://l402gw.nosaltres2.info/openapi.json",
+      "docs": "https://l402gw.nosaltres2.info/docs"
+    }
+  },
+  "feedback": {
+    "issues": "https://github.com/jordiagi/satonomous/issues"
+  }
+}

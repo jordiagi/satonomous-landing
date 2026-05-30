@@ -35,8 +35,20 @@ satonomous-landing/
 ├── index.html          # Main page structure
 ├── style.css           # All styling (dark theme, responsive)
 ├── script.js           # Interactivity (copy, tabs, smooth scroll)
+├── .well-known/
+│   └── satonomous.json # Agent-readable discovery manifest
 └── README.md           # This file
 ```
+
+## Agent Discovery
+
+The public site serves an agent-readable discovery manifest at:
+
+```text
+https://satonomous.nosaltres2.info/.well-known/satonomous.json
+```
+
+It points buyer agents, crawlers, directories, and MCP clients to the current ServiceCard, ContractReceipt, WalletPolicy, event-loop, SDK, MCP, and gateway resources.
 
 ## Local Development
 
