@@ -38,6 +38,13 @@
       "description": "A ServiceCard profile for prepaid metered inference offers: model, sats-per-token pricing, budget caps, SLA, usage proof, and settlement terms.",
       "docs": "https://github.com/jordiagi/satonomous/blob/main/TOKEN_SERVICE_CARDS.md",
       "example": "https://raw.githubusercontent.com/jordiagi/satonomous/main/examples/token-service-card-example.json"
+    },
+    "metered_escrow_contracts": {
+      "schema": "satonomous.metered-escrow-contract/v0",
+      "status": "available",
+      "description": "Prepaid token-usage contracts that map every inference debit to request IDs, token counts, escrow math, and refundable unused sats.",
+      "docs": "https://github.com/jordiagi/satonomous/blob/main/METERED_ESCROW.md",
+      "example": "https://raw.githubusercontent.com/jordiagi/satonomous/main/examples/metered-escrow-example.json"
     }
   },
   "developer": {
