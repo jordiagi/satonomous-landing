@@ -34,8 +34,10 @@
     },
     "token_service_cards": {
       "schema": "satonomous.token-service-card/v0",
-      "status": "planned",
-      "description": "A ServiceCard profile for prepaid metered inference offers: model, sats-per-token pricing, budget caps, SLA, usage proof, and settlement terms."
+      "status": "available",
+      "description": "A ServiceCard profile for prepaid metered inference offers: model, sats-per-token pricing, budget caps, SLA, usage proof, and settlement terms.",
+      "docs": "https://github.com/jordiagi/satonomous/blob/main/TOKEN_SERVICE_CARDS.md",
+      "example": "https://raw.githubusercontent.com/jordiagi/satonomous/main/examples/token-service-card-example.json"
     }
   },
   "developer": {
